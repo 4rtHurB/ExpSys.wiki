@@ -3,6 +3,7 @@ Table needed to store all data related with users. And this table contains:
 * **id**
 * **name**
 * **login**
+* **bio**
 * **email**
 * **password**
 * **country**
@@ -29,4 +30,12 @@ Skills is the main entity on the platform. Because all data of skills stores in 
 * **image**
 * **description**
 # Users_Skills
+This is intermediate table which bind tables Users and Skills. Table consist of:
+* **id**
+* **user_id**
+* **skill_id**
 # Vacancy_Number
+The table contains the number of entries for a certain period of time. This table have next fields: 
+* **id**
+* **skill_id**
+* **last_count_vacancy**
