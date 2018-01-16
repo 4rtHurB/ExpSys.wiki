@@ -16,6 +16,12 @@ Table Followers consist of:
 * **user_id**
 * **follower_id**
 # Notification
+Users can receive notifications about different events. All of this notifications saved in table Notification.
+This table contains:
+* **id**
+* **user_id**
+* **type**
+* **message**
 # Skills
 # Users_Skills
 # Vacancy_Number
