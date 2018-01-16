@@ -23,5 +23,10 @@ This table contains:
 * **type**
 * **message**
 # Skills
+Skills is the main entity on the platform. Because all data of skills stores in table Skills. This table contains of:
+* **id**
+* **title**
+* **image**
+* **description**
 # Users_Skills
 # Vacancy_Number
